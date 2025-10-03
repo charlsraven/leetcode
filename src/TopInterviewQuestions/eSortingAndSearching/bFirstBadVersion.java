@@ -1,4 +1,4 @@
-package TopInterviewQuestions.SortingAndSearching;
+package TopInterviewQuestions.eSortingAndSearching;
 
 /**
  * <a href="https://leetcode.com/explore/interview/card/top-interview-questions-easy/96/sorting-and-searching/774/">First Bad Version</a>
